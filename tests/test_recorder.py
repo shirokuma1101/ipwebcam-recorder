@@ -18,7 +18,7 @@ class CommandTests(unittest.TestCase):
         self.assertIn("0:v:0", args)
         self.assertIn("1:a:0", args)
         self.assertIn("matroska", args)
-        self.assertEqual(args[args.index("-crf") + 1], "28")
+        self.assertEqual(args[args.index("-crf") + 1], "30")
         self.assertEqual(args[args.index("-preset") + 1], "veryfast")
         self.assertNotEqual(args[-1], recorder.command(Path("/recordings"))[-1])
 
